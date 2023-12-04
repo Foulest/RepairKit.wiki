@@ -18,5 +18,3 @@ We're thrilled that you're interested in contributing. Your help is essential fo
 
 ### Questions?
 If you have any questions or need assistance, feel free to reach out to the maintainers through the [Issues](https://github.com/Foulest/RepairKit/issues) section.
-
-Thank you for contributing!
