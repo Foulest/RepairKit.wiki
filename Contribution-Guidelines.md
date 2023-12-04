@@ -17,4 +17,4 @@ We're thrilled that you're interested in contributing. Your help is essential fo
 3. **Merge:** If your changes are approved, a maintainer will merge your pull request.
 
 ### Questions?
-If you have any questions or need assistance, feel free to reach out to the maintainers through the [Issues](https://github.com/Foulest/RepairKit/issues) section.
+If you have any questions or need assistance, feel free to reach out to the maintainers through the [Issues section](https://github.com/Foulest/RepairKit/issues).
