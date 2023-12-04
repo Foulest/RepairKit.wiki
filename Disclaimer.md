@@ -5,7 +5,7 @@ RepairKit has been developed with the utmost care and attention to detail. Howev
 RepairKit is provided "as is," without warranty of any kind, expressed or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement. The entire risk as to the quality and performance of the software is with you. Should the software prove defective, you assume the cost of all necessary servicing, repair, or correction.
 
 ### User Responsibility
-It is your responsibility to understand the capabilities and limitations of RepairKit. You are advised to thoroughly test any changes in a controlled environment before applying them to a live system. Always ensure that you have complete and updated backups of your system before using the software. The use of RepairKit should be done at your discretion and based on your judgment and expertise.
+It is your responsibility to understand the capabilities and limitations of RepairKit. You are advised to thoroughly test any changes in a controlled environment before applying them to a live system. Always ensure complete and updated system backups before using the software. RepairKit should be used at your discretion and based on your judgment and expertise.
 
 ### Acknowledgment
-By downloading, installing, or using RepairKit, you are agreeing to this disclaimer. If you do not agree with the terms of this disclaimer, do not use the software.
+By downloading, installing, or using RepairKit, you are agreeing to this disclaimer. If you disagree with this disclaimer's terms, do not use the software.
