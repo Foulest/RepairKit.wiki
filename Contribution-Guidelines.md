@@ -1,5 +1,5 @@
 # Contribution Guidelines
-We're thrilled that you're interested in contributing to this project. Your help is essential for making it great.
+We're thrilled that you're interested in contributing. Your help is essential for making it great.
 
 ## Getting Started
 1. **Familiarize yourself with the project:** Read the documentation to understand the project and its goals.
@@ -19,4 +19,4 @@ We're thrilled that you're interested in contributing to this project. Your help
 ## Questions?
 If you have any questions or need assistance, feel free to reach out to the maintainers through the [Issues](https://github.com/Foulest/RepairKit/issues) section.
 
-Thank you for contributing to the project!
+Thank you for contributing!
