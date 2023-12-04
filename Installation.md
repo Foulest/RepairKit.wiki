@@ -2,24 +2,21 @@
 Installing RepairKit is straightforward since it's a standalone executable. Follow these steps to get started:
 
 ### Prerequisites
-- Ensure that you have Java installed on your computer. RepairKit requires Java 8. If you don't have Java installed, download and install it from [Oracle's Java website](https://www.java.com/en/download/manual.jsp) or adopt a version from [Adoptium](https://adoptium.net/temurin/releases/?arch=x64&package=jre&version=8&os=windows).
-- Windows 10 or later is required.
+- RepairKit requires Java 8. Ensure Java is installed on your computer. If not, download and install it from [Oracle's Java website](https://java.com/en/download/manual.jsp) or [Adoptium](https://adoptium.net/temurin/releases/?arch=x64&package=jre&version=8&os=windows). For help with Java installation, see [this guide](https://java.com/en/download/help/download_options.html).
+- Windows 10 or later is required. For optimal performance, ensure your system meets [these requirements](https://java.com/en/download/help/sysreq.html).
 
 ### Downloading RepairKit
-1. Navigate to the [Releases page](https://github.com/Foulest/RepairKit/releases) of the RepairKit repository.
-2. Download the latest version of RepairKit. Look for a file named **`RepairKit.exe`**.
+1. Go to the [Releases page](https://github.com/Foulest/RepairKit/releases) of the RepairKit repository.
+2. Download the latest version, typically named **RepairKit.exe**.
 
 ### Running RepairKit
-1. After downloading, navigate to the folder where `RepairKit.exe` is saved.
-2. Double-click the `RepairKit.exe` file to run the application.
-   - If your system displays a security warning asking if you trust the application, confirm that you trust the source to proceed.
-3. There's no need to install the software - it runs directly from the executable file.
+1. Locate the downloaded `RepairKit.exe` file in the folder where RepairKit was saved.
+2. Double-click the file to run the application. If a security warning appears, verify the source and proceed if it's trusted.
+3. RepairKit runs directly from the executable file with no further installation.
 
 ### Creating a Shortcut (Optional)
-1. To easily access RepairKit, you can create a shortcut on your desktop:
-   - Right-click on the `RepairKit.exe` file.
-   - Select `Send to` > `Desktop (create shortcut)`.
+- For quick access, right-click `RepairKit.exe` and choose `Send to` > `Desktop (create shortcut)`.
 
 ### Troubleshooting
-- If the application does not start, ensure that you have the correct version of Java installed and that your Windows version is compatible.
-- If you encounter any other issues, seek support by opening an issue in the [Issues](https://github.com/Foulest/RepairKit/issues) section.
+- If RepairKit fails to start, check your Java version and Windows compatibility.
+- For further issues, please seek support by opening an issue in the [Issues section](https://github.com/Foulest/RepairKit/issues). Don't forget to provide details about the issue for effective assistance.
