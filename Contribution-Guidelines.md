@@ -3,7 +3,7 @@ We're thrilled that you're interested in contributing. Your help is essential fo
 
 ### Getting Started
 1. **Familiarize yourself with the project:** Read the documentation to understand the project and its goals.
-2. **Check the issues:** Browse the [Issues](https://github.com/Foulest/RepairKit/issues) section to see if your concern or idea has already been addressed.
+2. **Check the issues:** Browse the [Issues section](https://github.com/Foulest/RepairKit/issues) to see if your concern or idea has already been addressed.
 3. **Fork and clone the repository:** Make your own copy of the project and work on it.
 
 ### Making Changes
