@@ -4,7 +4,6 @@ Welcome to the RepairKit Wiki, the definitive guide for utilizing and understand
 
 ### Quick Navigation
 - [Installation Guide](https://github.com/Foulest/RepairKit/wiki/Installation): Detailed instructions on how to install RepairKit on your Windows PC.
-- [Usage Instructions](https://github.com/Foulest/RepairKit/wiki/Usage): Extensive information on how to use RepairKit, including guidance on its various features and tools.
 - [Contribution Guidelines](https://github.com/Foulest/RepairKit/wiki/Contribution-Guidelines): Information on how you can contribute to the development and improvement of RepairKit.
 - [Disclaimer and Legal Information](https://github.com/Foulest/RepairKit/wiki/Disclaimer): Important legal information and terms of use for the RepairKit software.
 
