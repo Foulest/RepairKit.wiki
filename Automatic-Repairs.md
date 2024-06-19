@@ -39,9 +39,9 @@ Here are all of RepairKit's changes to your system policies:
 
 ***
 
-### RBloatwareatware
+### Remove Bloatware
 
-RepairKit will automatically uninBloatwareatware on your system.
+RepairKit will automatically uninstall bloatware on your system.
 
 Here are all of the bloatware apps that RepairKit removes:
 
@@ -85,11 +85,11 @@ Here are all of the bloatware apps that RepairKit removes:
 * Twitter
 * Wallet
 * Windows Phone
-* And over 250+ third-party publishers
+* Apps from over 250+ third-party publishers
 
 ***
 
-## Repair Disk Issues
+### Repair Disk Issues
 
 Repairing disk issues is a multi-stage check.
 
@@ -103,7 +103,7 @@ Repairing disk issues is a multi-stage check.
 
 ***
 
-## Run Registry Tweaks
+### Run Registry Tweaks
 
 Here's a summary of every registry tweak RepairKit applies:
 
@@ -242,7 +242,7 @@ Here's a summary of every registry tweak RepairKit applies:
 
 ***
 
-## Run Service Tweaks
+### Run Service Tweaks
 
 RepairKit will automatically disable obsolete and privacy-invasive services.
 
@@ -266,7 +266,7 @@ Here's a summary of every service RepairKit disables:
 
 ***
 
-## Run Settings Tweaks
+### Run Settings Tweaks
 
 Here's a summary of every setting tweak RepairKit applies:
 
@@ -310,7 +310,7 @@ Here's a summary of every setting tweak RepairKit applies:
 
 ***
 
-## Scan with Windows Defender
+### Scan with Windows Defender
 
 RepairKit automatically runs a Quick Scan with Windows Defender.
 
