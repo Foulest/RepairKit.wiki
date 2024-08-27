@@ -143,7 +143,6 @@ Here's a summary of every registry tweak RepairKit applies:
 
 * Patches security vulnerabilities
   * Hides the Administrator and Guest accounts
-  * Disables Windows Script Host
   * Enables Microsoft Update Service
   * Disables AutoRun for all drive types
   * Enables Advanced Startup for BitLocker
