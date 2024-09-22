@@ -1,3 +1,9 @@
+> **Note:** The following page details RepairKit's default settings for Automatic Repairs and may be outdated.
+> 
+> If you want to change any aspect of the repair, modify the configuration files in the config folder.
+> 
+> **Only modify these files if you know what you are doing.**
+
 ## Automatic Repairs
 
 This section details every aspect of RepairKit's Automatic Repairs feature.
